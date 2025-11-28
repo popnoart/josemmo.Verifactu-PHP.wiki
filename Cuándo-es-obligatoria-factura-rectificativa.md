@@ -14,4 +14,5 @@ Cancelación de un servicio.
 Aplicación de descuentos posteriores a la emisión.
 Recuperación de IVA en facturas impagadas
 Cuando han transcurrido los plazos legales (6 meses o 1 año según el tamaño de la empresa).
+
 [Fuente](https://www.facturalia.info/que-es-una-factura-rectificativa-y-cuando-es-obligatoria/)
