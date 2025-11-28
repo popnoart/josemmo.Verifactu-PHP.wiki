@@ -1,3 +1,5 @@
+## 9. Anexo II: Operativa de remisión voluntaria «VERI*FACTU»
+
 En la remisión voluntaria los obligados tributarios remitirán inmediatamente a la Administración tributaria, de forma automática y segura por medios electrónicos, todos los registros de facturación generados en sus sistemas informáticos.
 
 ### 9.1. Operativa: Alta de un registro de facturación.
